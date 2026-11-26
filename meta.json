@@ -1,0 +1,23 @@
+{
+  "repo": "sonarqube-code-quality-scanner",
+  "product": "SonarQube Code Quality Scanner",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "sonarqube-code-quality-scanner",
+    "sonarqube-code-scanner",
+    "security-scanner",
+    "how-to-install-sonarqube-code-scanner",
+    "how-to-setup-sonarqube-code-scanner",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "sonarqube-quality"
+  ],
+  "site": "unaflore.co",
+  "product_title": "SonarQube Code Quality Scanner"
+}
